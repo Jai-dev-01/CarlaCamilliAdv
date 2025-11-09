@@ -1,0 +1,555 @@
+/* ----- VARIÁVEIS DE DESIGN ----- */
+:root {
+  --verde-escuro: #1c3b2f;
+  --verde-claro: #a3c4a1;
+  --bege-claro: #f7f5f0;
+  --dourado-suave: #c5a770;
+  --texto: #333333;
+  --branco: #ffffff;
+
+  --fonte-titulo: "Playfair Display", serif;
+  --fonte-texto: "Poppins", sans-serif;
+}
+
+/* ----- RESET BÁSICO ----- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--fonte-texto);
+  font-size: 16px;
+  line-height: 1.6;
+  background-color: var(--bege-claro);
+  color: var(--texto);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 60px 0;
+}
+
+h1,
+h2 {
+  font-family: var(--fonte-titulo);
+  color: var(--verde-escuro);
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2.8rem;
+}
+
+h2 {
+  font-size: 2.2rem;
+  text-align: center;
+}
+
+h3 {
+  font-family: var(--fonte-texto);
+  font-weight: 600;
+  color: var(--verde-escuro);
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 15px;
+}
+
+p.subtitle {
+  text-align: center;
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: -15px auto 30px auto;
+}
+
+.fixed-navbar {
+  position: fixed; /* Fixa o header no topo */
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #f7f5f0; /* Fundo preto para combinar com sua logo */
+  padding: 10px 0; /* Espaçamento interno (10px em cima e embaixo) */
+  z-index: 1000; /* Garante que o header fique acima de todo o conteúdo */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Sombra sutil */
+}
+
+.logo-link {
+  display: inline-block; /* Para o link se comportar bem */
+}
+
+.logo {
+  height: 70px; /* <<< AJUSTE A ALTURA DA SUA LOGO AQUI */
+  width: auto; /* Largura automática para manter a proporção */
+  display: block; /* Remove qualquer espaço extra abaixo da imagem */
+}
+
+/*
+|--------------------------------------------------------------------------
+| AJUSTE PARA O CONTEÚDO NÃO FICAR ATRÁS DO HEADER
+|--------------------------------------------------------------------------
+
+
+/* *** NOVO CSS PARA O FORMULÁRIO ***
+*/
+.contato-email {
+  background-color: var(--branco);
+}
+
+.contact-form {
+  max-width: 700px;
+  margin: 30px auto 0 auto;
+  background: var(--bege-claro);
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600; /* ----- VARIÁVEIS DE DESIGN ----- */
+  :root {
+    --verde-escuro: #1c3b2f;
+    --verde-claro: #a3c4a1;
+    --bege-claro: #f7f5f0;
+    --dourado-suave: #c5a770;
+    --texto: #333333;
+    --branco: #ffffff;
+
+    --fonte-titulo: "Playfair Display", serif;
+    --fonte-texto: "Poppins", sans-serif;
+  }
+}
+
+/* ----- BOTÕES ----- */
+.cta-button {
+  display: inline-block;
+  background-color: var(--verde-claro);
+  color: var(--verde-escuro);
+  font-weight: 600;
+  padding: 15px 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  border: 2px solid var(--verde-claro);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cta-button:hover {
+  background-color: var(--verde-escuro);
+  color: var(--branco);
+  border-color: var(--verde-escuro);
+  transform: translateY(-2px);
+}
+
+.cta-button-secondary {
+  display: inline-block;
+  background-color: transparent;
+  color: var(--verde-escuro);
+  font-weight: 600;
+  padding: 12px 25px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  border: 2px solid var(--verde-escuro);
+}
+
+.cta-button-secondary:hover {
+  background-color: var(--verde-escuro);
+  color: var(--branco);
+}
+
+.microcopy {
+  display: block;
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* ----- HERO ----- */
+.hero {
+  background-color: var(--branco);
+  padding: 80px 0;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.hero-content h1 {
+  color: var(--verde-escuro);
+}
+
+.hero-content p {
+  font-size: 1.15rem;
+  margin-bottom: 30px;
+}
+
+/* ----- ÁREAS DE ATUAÇÃO ----- */
+.areas {
+  background-color: var(--branco);
+}
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.card {
+  background-color: var(--bege-claro);
+  border: 1px solid #eee;
+  padding: 30px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07);
+}
+
+.card i {
+  font-size: 2.5rem;
+  color: var(--dourado-suave);
+  margin-bottom: 15px;
+}
+
+.card.cta-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--verde-claro);
+  border-color: var(--verde-claro);
+}
+
+/* ----- SOBRE ----- */
+.sobre {
+  background-color: var(--bege-claro);
+  text-align: center;
+}
+
+.sobre .container {
+  max-width: 800px;
+}
+
+.autoridade-blocos {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.autoridade-blocos li {
+  background: var(--branco);
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: 600;
+  color: var(--verde-escuro);
+  border: 1px solid var(--verde-claro);
+}
+
+.autoridade-blocos li i {
+  color: var(--dourado-suave);
+  margin-right: 8px;
+}
+
+/* ----- PLANEJAMENTO ----- */
+.planejamento {
+  background-color: var(--verde-escuro);
+  color: var(--branco);
+  text-align: center;
+}
+
+.planejamento h2 {
+  color: var(--branco);
+}
+
+.planejamento ul {
+  list-style: none;
+  max-width: 600px;
+  margin: 20px auto 30px auto;
+  text-align: left;
+}
+
+.planejamento ul li {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.planejamento ul li i {
+  color: var(--verde-claro);
+  margin-right: 10px;
+}
+
+.planejamento .cta-button {
+  background-color: var(--verde-claro);
+  color: var(--verde-escuro);
+}
+
+.planejamento .cta-button:hover {
+  background-color: var(--branco);
+  color: var(--verde-escuro);
+}
+
+/* ----- DEPOIMENTOS ----- */
+.depoimentos {
+  background-color: var(--bege-claro);
+}
+
+.depoimentos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.depoimento-card {
+  background: var(--branco);
+  padding: 30px;
+  border-radius: 10px;
+  border-left: 5px solid var(--dourado-suave);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.depoimento-card p {
+  font-style: italic;
+  font-size: 1.05rem;
+  margin-bottom: 15px;
+}
+
+.depoimento-card span {
+  font-weight: 600;
+  color: var(--verde-escuro);
+}
+
+/* ----- CTA FINAL ----- */
+.cta-final {
+  background-color: var(--verde-claro);
+  text-align: center;
+}
+
+.cta-final .container {
+  max-width: 700px;
+}
+
+.cta-final h2 {
+  color: var(--verde-escuro);
+}
+
+.cta-final .cta-button {
+  background-color: var(--verde-escuro);
+  color: var(--branco);
+  border-color: var(--verde-escuro);
+}
+
+.cta-final .cta-button:hover {
+  background-color: var(--branco);
+  color: var(--verde-escuro);
+  border-color: var(--branco);
+}
+
+/* ----- RODAPÉ ----- */
+footer {
+  background-color: var(--verde-escuro);
+  color: var(--bege-claro);
+  padding: 40px 0 20px 0;
+  text-align: center;
+}
+
+footer h3 {
+  color: var(--branco);
+  font-family: var(--fonte-texto);
+  font-size: 1.2rem;
+}
+
+footer p {
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+  color: var(--verde-claro);
+}
+
+.social-links {
+  margin: 20px 0;
+}
+
+.social-links a {
+  color: var(--branco);
+  font-size: 1.8rem;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: var(--dourado-suave);
+}
+
+.copyright {
+  font-size: 0.8rem;
+  color: #aaa;
+  margin-top: 20px;
+  margin-bottom: 0;
+}
+
+/* *** NOVO CSS PARA O FORMULÁRIO ***
+*/
+.contato-email {
+  background-color: var(--branco);
+}
+
+.contact-form {
+  max-width: 700px;
+  margin: 30px auto 0 auto;
+  background: var(--bege-claro);
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  color: var(--verde-escuro);
+  margin-bottom: 5px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: var(--fonte-texto);
+  font-size: 1rem;
+  background: var(--branco);
+}
+
+.form-group textarea {
+  resize: vertical; /* Permite ao usuário redimensionar verticalmente */
+}
+
+.contact-form .cta-button {
+  width: 100%;
+  font-size: 1.1rem;
+  border: none;
+  cursor: pointer;
+}
+
+
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: var(--fonte-texto);
+  font-size: 1rem;
+  background: var(--branco);
+}
+
+.form-group textarea {
+  resize: vertical; /* Permite ao usuário redimensionar verticalmente */
+}
+
+.contact-form .cta-button {
+  width: 100%;
+  font-size: 1.1rem;
+  border: none;
+  cursor: pointer;
+}
+
+/* ----- RESPONSIVIDADE (igual) ----- */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  .hero {
+    padding: 60px 0;
+    min-height: auto;
+  }
+
+  .autoridade-blocos {
+    flex-direction: column;
+  }
+}
+
+/*
+|--------------------------------------------------------------------------
+| ESTILOS DAS MENSAGENS DE STATUS DO FORMULÁRIO
+|--------------------------------------------------------------------------
+*/
+
+#form-status {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: 600;
+  text-align: center;
+  display: block; /* Garante que é visível */
+  font-size: 0.95rem;
+}
+
+/* Esconde a mensagem por padrão quando está vazia */
+#form-status:empty {
+  display: none;
+}
+
+.status-loading {
+  color: #555;
+  background-color: #f4f4f4;
+  border: 1px solid #ddd;
+}
+
+.status-success {
+  color: var(--verde-escuro, #1c3b2f); /* Usa sua cor principal */
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+}
+
+.status-error {
+  color: #721c24;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+}
